@@ -73,6 +73,6 @@ Daftar Kebutuhan Use Case Laboratorium
 | LAB-UC10 | Hapus Data Peralatan         | Baru pada Pertemuan 4; use case khusus dari LAB-UC02                                              | LAB-R08          |
 | LAB-UC11 | Catat Pengembalian Peralatan | Baru pada Pertemuan 4; fungsi utama Petugas; direalisasikan LAB-CO02                              | LAB-R09          |
 | LAB-UC12 | Periksa Kondisi Peralatan    | Baru pada Pertemuan 4; perilaku yang disertakan LAB-UC11                                          | LAB-R10          |
-
+kl
 
 
